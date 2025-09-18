@@ -1,0 +1,19 @@
+name: "Shalu Jain"
+role: "Information Security Analyst & RSA Archer Specialist"
+bio: "Shalu brings over 10 years of enterprise security excellence and GRC platform mastery. Her expertise in RSA Archer development, combined with comprehensive security management experience at Sony and Wipro, makes her instrumental in delivering automated, scalable security solutions."
+photo: "assets/img/team-shalu.jpg"
+linkedin: "https://www.linkedin.com/in/shalujain18/"
+certifications:
+  - "CISM"
+  - "CompTIA Security+"
+  - "Certified in Cybersecurity (CC)"
+  - "ISO 27001 Lead Auditor"
+skills:
+  - "RSA Archer Development"
+  - "Enterprise Security Architecture"
+  - "Incident Response"
+  - "GRC Process Automation"
+  - "Vulnerability Assessment"
+motto: "Complex compliance challenges deserve elegant, automated solutions that empower teams to focus on strategic security outcomes."
+order: 2
+featured: true
